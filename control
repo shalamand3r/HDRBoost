@@ -1,0 +1,11 @@
+Package: com.shalamand3r.hdrboost
+Name: HDR Boost
+Version: 1.0
+Architecture: iphoneos-arm64
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: Make your display up to 2x brighter!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/hdrboost.png
+SileoDepiction: https://shalamand3r.github.io/depictions/hdrboost.json
