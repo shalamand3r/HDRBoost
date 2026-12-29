@@ -1,5 +1,5 @@
 Package: com.shalamand3r.hdrboost
-Name: HDR Boost
+Name: HDRBoost
 Version: 1.0
 Architecture: iphoneos-arm64
 Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
