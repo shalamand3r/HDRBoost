@@ -1,7 +1,7 @@
 # HDRBoost ☀️
 ### Make your display up to 2x brighter!
 
-HDRBoost uses your OLED display's HDR headroom to push your screen up to 2x brighter than normal max brightness. Hold the brightness slider in Control Center and tap **HDR** to toggle it.
+HDRBoost uses your display's HDR headroom to push your screen up to 2x brighter than normal max brightness. Hold the brightness slider in Control Center and tap **HDR** to toggle it.
 
 ---
 
@@ -23,7 +23,9 @@ HDRBoost uses your OLED display's HDR headroom to push your screen up to 2x brig
 
 ## Compatibility
 
-Supports **rootless jailbreaks** on iOS 15.0 and later (`arm64` / `arm64e`). Needs an iPhone with an OLED screen and HDR support.
+Supports **rootless jailbreaks** on iOS 15.0 and later (`arm64` / `arm64e`).
+
+Requires an OLED iPhone or a mini-LED/OLED iPad. A brighter screen uses more battery and can make your device warm. If it gets too hot, iOS dims the screen by itself.
 
 Download from **[Releases](https://github.com/shalamand3r/HDRBoost/releases)** or **[Add my Sileo Repo](https://shalamand3r.github.io)**
 
