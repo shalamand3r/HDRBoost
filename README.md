@@ -1,14 +1,14 @@
-# HDR Boost ☀️
+# HDRBoost ☀️
 ### Make your display up to 2x brighter!
 
-HDR Boost uses your OLED display's HDR headroom to push your screen up to 2x brighter than normal max brightness. Hold the brightness slider in Control Center and tap **HDR** to toggle it.
+HDRBoost uses your OLED display's HDR headroom to push your screen up to 2x brighter than normal max brightness. Hold the brightness slider in Control Center and tap **HDR** to toggle it.
 
 ---
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="HDRBoostIconDark.webp">
-    <img src="HDRBoostIconLight.webp" width="280" alt="HDR Boost icon" style="border-radius: 18px;">
+    <img src="HDRBoostIconLight.webp" width="280" alt="HDRBoost icon" style="border-radius: 18px;">
   </picture>
 </p>
 
